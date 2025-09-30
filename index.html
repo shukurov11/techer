@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>1-avgust — Abduhakimova Zebo ustozimga</title>
+  <style>
+    body{
+      margin:0; font-family:'Segoe UI',Arial,sans-serif;
+      background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fad390);
+      color:#2c2c54; 
+      display:flex; align-items:center; justify-content:center;
+      min-height:100vh; padding:20px;
+    }
+    .card{
+      max-width:950px; width:100%; padding:36px;
+      background:rgba(255,255,255,0.8);
+      border-radius:20px; 
+      box-shadow:0 15px 40px rgba(0,0,0,0.25);
+      border:1px solid rgba(255,255,255,0.6);
+      position:relative; overflow:hidden;
+      transition:transform 0.3s ease;
+    }
+    .card:hover{ transform:scale(1.02); }
+  
+    .photo{
+  width:120px;
+  height:120px;
+  border-radius:50%;
+  overflow:hidden; 
+  border:3px solid rgba(0,0,0,0.1);
+  transition:transform 0.4s ease;
+}
+
+.photo:hover{
+  transform:scale(1.1) rotate(3deg); 
+}
+
+.photo img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform 0.4s ease;
+}
+
+.photo:hover img{
+  transform:scale(1.2);
+}
+
+  
+    h1{font-size:30px;margin:0;color:#b33939}
+    .tag{
+      margin-top:10px;display:inline-block;
+      background:linear-gradient(90deg,#f6d365,#fda085);
+      padding:6px 14px;border-radius:999px;
+      color:#fff;font-weight:bold;font-size:14px;
+      transition:background 0.4s ease;
+    }
+    .tag:hover{
+      background:linear-gradient(90deg,#ff9966,#ff5e62);
+    }
+  
+    .text{margin-top:24px;font-size:19px;line-height:1.8;color:#2c2c54}
+    .text strong{color:#e55039}
+    .quote{margin-top:20px;font-style:italic;opacity:0.9;
+      font-size:18px;line-height:1.6;color:#6a1b9a}
+  
+    .footer{margin-top:28px;display:flex;gap:10px;flex-wrap:wrap}
+    .pill{
+      background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+      padding:8px 14px;border-radius:8px;font-size:14px;color:#2c2c54;
+      transition:transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .pill:hover{
+      transform:translateY(-5px) scale(1.05);
+      box-shadow:0 8px 18px rgba(0,0,0,0.2);
+    }
+  
+    .btn{
+      margin-top:24px;padding:12px 20px;border:none;
+      border-radius:10px;font-weight:bold;cursor:pointer;
+      background:#e55039;color:#fff;
+      box-shadow:0 6px 18px rgba(229,80,57,0.4);
+      transition:background 0.3s ease, transform 0.3s ease;
+    }
+    .btn:hover{
+      background:#ff6b6b;
+      transform:scale(1.07);
+    }
+  
+    .confetti span{border-radius:50%}
+  </style>
+  
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="photo">
+        <img src="Ustoz.jpg" alt="Ustoz rasmi">
+      </div>
+      <div>
+        <h1>Zebo USTOZ</h1>
+        <div class="tag">IT Mentor — O‘qituvchim ⭐</div>
+      </div>
+    </div>
+
+    <div class="text">
+      Hurmatli <strong> Zebo Ustoz</strong>,<br><br>
+      Sizni bu muborak 1-avgust ustozlar kuni bilan chin dildan tabriklayman. Sizning saboqlaringiz hayotimda burilish yasadi. 
+      Har bir mashg‘ulot, har bir misol, har bir maslahat — barchasi mening kelajagim uchun katta asos bo‘lib xizmat qildi. 
+      Sizning sabr-toqatingiz, mehringiz va qat’iyatingiz tufayli men IT olamida dadil qadam tashlay boshladim.<br><br>
+
+      Siz meni nafaqat kod yozishga, balki mustaqil fikrlashga, muammoga yechim topishga, hayotga texnologik nigoh bilan qarashga o‘rgatdingiz. 
+      Har bir o‘rgatilgan funksiya, yozilgan kod, tuzatilgan xatolik — mening bilimimni kuchaytiribgina qolmay, 
+      shaxs sifatida ham o‘sishimga sabab bo‘ldi. <br><br>
+
+      Men uchun siz — nafaqat ustoz, balki yo‘lchi yulduz, ustoz emas, balki ilhom manbai, doimiy motivatsiya. 
+      Siz tufayli men bugun kompyuter qarshisida ishonch bilan o‘tirib, ertangi kunimni yorqin tasavvur qila olyapman. 
+      Siz menga ko‘rsatgan yo‘l — bu faqat IT emas, balki hayot yo‘li.<br><br>
+
+      Bugun men faxr bilan ayta olaman: “Menda bunday ustoz bor!”  
+      Sizning ismingiz — <strong>Abduhakimova Zebo</strong> — qalbimda doimiy hurmat bilan yozilgan. 
+      Har qanday muvaffaqiyatimda, har qanday yutug‘imda sizning hissangiz bor. <br><br>
+    </div>
+
+    <div class="quote">
+      “Ustoz — insonning eng katta boyligi, talabaning esa eng katta omadidir.  
+      Siz men uchun omad bo‘ldingiz, ustozim!”
+    </div>
+
+    <div class="footer">
+      <div class="pill">1-avgust — Ustozlar kuni</div>
+      <div class="pill">Ustoz: Abduhakimova Zebo</div>
+      <div class="pill">O‘quvchi: Muhammadqodir</div>
+   
+    </div>
+
+    <button class="btn" onclick="window.print()">Sahifani chop etish</button>
+
+    <div class="confetti" id="confetti"></div>
+  </div>
+
+  <style>
+    body{
+      margin:0; font-family:'Segoe UI',Arial,sans-serif;
+      background:linear-gradient(135deg,#00ffea,#eff381,#5eff00);
+      color:#2c2c54; 
+      display:flex; align-items:center; justify-content:center;
+      min-height:100vh; padding:20px;
+    }
+    .card{
+      max-width:950px; width:100%; padding:36px;
+      background:rgba(255,255,255,0.8);
+      border-radius:20px; 
+      box-shadow:0 15px 40px rgba(0,0,0,0.25);
+      border:1px solid rgba(255,255,255,0.6);
+      position:relative; overflow:hidden;
+    }
+    h1{font-size:30px;margin:0;color:#b33939}
+    .tag{margin-top:10px;display:inline-block;
+      background:linear-gradient(90deg,#f6d365,#fda085);
+      padding:6px 14px;border-radius:999px;
+      color:#fff;font-weight:bold;font-size:14px}
+    .text{margin-top:24px;font-size:19px;line-height:1.8;color:#2c2c54}
+    .text strong{color:#e55039}
+    .quote{margin-top:20px;font-style:italic;opacity:0.9;
+      font-size:18px;line-height:1.6;color:#6a1b9a}
+    .footer{margin-top:28px;display:flex;gap:10px;flex-wrap:wrap}
+    .pill{background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+      padding:8px 14px;border-radius:8px;font-size:14px;color:#2c2c54}
+    .btn{margin-top:24px;padding:12px 20px;border:none;
+      border-radius:10px;font-weight:bold;cursor:pointer;
+      background:#e55039;color:#fff;
+      box-shadow:0 6px 18px rgba(229,80,57,0.4)}
+    .confetti span{border-radius:50%}
+  </style>
+  
+</body>
+</html>
